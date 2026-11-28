@@ -1,0 +1,13 @@
+{
+  "marke": "KTM",
+  "modell": "Life Joy",
+  "produktart": "E-Bike Damen",
+  "zustand": "gut",
+  "merkmal": "Bosch Motor",
+  "daten": ["Rahmenhöhe 46 cm", "Akku 500 Wh"],
+  "lieferumfang": "E-Bike, Ladegerät, 2 Schlüssel",
+  "maengel": "Kratzer am Rahmen hinten links, siehe Foto 4",
+  "preis": 1450,
+  "versand": false,
+  "abholort": "Graz-Liebenau"
+}
